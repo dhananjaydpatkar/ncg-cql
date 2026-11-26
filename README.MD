@@ -4,6 +4,13 @@ A framework for developing and operationalizing National Cancer Grid (NCG India)
 
 ---
 
+## Prototype
+* Guideline Authoring Studio : https://production.d240wmli0egez.amplifyapp.com
+* Point Of Care CDSS Engine : https://production.d363iqgbc372rx.amplifyapp.com/?guideline=NCG_FL_2020
+
+---
+
+
 ## Workspace Structure
 
 * **[`ncg-cql-authoring-mvp-v2/`](ncg-cql-authoring-mvp-v2/)** — **NCG Guideline Studio (v2)**
